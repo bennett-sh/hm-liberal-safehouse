@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"faab6d10be265214",
+				{
+					"PatchPropertyValue": [
+						"m_bLimitedAmmo",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

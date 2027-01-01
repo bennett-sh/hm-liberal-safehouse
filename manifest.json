@@ -1,19 +1,21 @@
 {
-	"$schema": "https://raw.githubusercontent.com/bennett-sh/schemas/main/hm/smf-mod.v2.schema.json",
-	"version": "1.2.2",
-	"id": "bsh.liberal-safehouse",
+	"id": "bsh.LiberalSafehouse",
 	"name": "Liberal Safehouse",
-	"contentFolders": ["content"],
 	"description": "The safehouse is now liberal and allows shooting and more",
 	"authors": ["BSh"],
+	"version": "1.2.2",
+	"frameworkVersion": "3.0.13",
+	"url": "https://github.com/bennett-sh/hm-liberal-safehouse",
+	"conditions": { "supportedGames": ["h3"] },
+	"data": { "contentFolders": ["content"] },
 	"options": [
 		{
+			"id": "limited-ammo",
+			"type": "boolean",
 			"name": "Limit Ammo",
-			"tooltip": "Use this option to disable the default infinite ammo mod in the safehouse.",
-			"contentFolders": ["limited-ammo"],
-			"type": "checkbox"
+			"description": "Use this option to disable the default infinite ammo mod in the safehouse.",
+			"defaultValue": false,
+			"data": { "contentFolders": ["limited-ammo"] }
 		}
-	],
-	"frameworkVersion": "2.12.4",
-	"updateCheck": "https://github.com/bennett-sh/hm-liberal-safehouse/releases/latest/download/updates.json"
+	]
 }

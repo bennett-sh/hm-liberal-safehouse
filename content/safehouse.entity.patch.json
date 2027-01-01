@@ -1,0 +1,109 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "e07c81c25ad49639" },
+		{ "RemoveEntity": "901665526a9ff11c" },
+		{ "RemoveEntity": "975b7045061419a5" },
+		{
+			"PatchEntity": [
+				"80a351216ee45b53",
+				{
+					"RemoveEventConnection": [
+						"OnFalse",
+						"Deactivate",
+						"e07c81c25ad49639"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"80a351216ee45b53",
+				{
+					"RemoveEventConnection": [
+						"OnFalse",
+						"Activate",
+						"975b7045061419a5"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"80a351216ee45b53",
+				{
+					"RemoveEventConnection": [
+						"OnTrue",
+						"Activate",
+						"e07c81c25ad49639"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"80a351216ee45b53",
+				{
+					"RemoveEventConnection": [
+						"OnTrue",
+						"Deactivate",
+						"975b7045061419a5"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"021b00c44646306c",
+				{
+					"RemoveEventConnection": [
+						"OnTrue",
+						"Activate",
+						"901665526a9ff11c"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"021b00c44646306c",
+				{
+					"RemoveEventConnection": [
+						"OnFalse",
+						"Deactivate",
+						"901665526a9ff11c"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"faab6d10be265214",
+				{
+					"parent": "03c56a51359c4434",
+					"name": "Liberal Freelancer Cripple",
+					"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
+					"properties": {
+						"m_bAim": { "type": "bool", "value": true },
+						"m_bBlindFire": { "type": "bool", "value": true },
+						"m_bActivateOnStart": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bFire": { "type": "bool", "value": true },
+						"m_bLimitedAmmo": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bPlaceItem": { "type": "bool", "value": true },
+						"m_bPickupItem": { "type": "bool", "value": true },
+						"m_bThrowItem": { "type": "bool", "value": true }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
